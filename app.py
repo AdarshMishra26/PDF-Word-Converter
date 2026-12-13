@@ -1,7 +1,7 @@
 from flask import Flask, request, render_template, send_file
 import os
 import tempfile
-from PyPDF2 import PdfReader
+from pypdf import PdfReader
 from docx import Document
 
 app = Flask(__name__)
